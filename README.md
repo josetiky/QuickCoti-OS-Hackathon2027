@@ -1,4 +1,4 @@
-# 🧾 QuickCoti OS — La administración de tu negocio, por voz y sin internet
+# 🧾  Conta-facil — La administración de tu negocio, por voz y sin internet
 
 > App móvil que **se arma sola a partir de una conversación** con el dueño del
 > negocio. Registra ventas, compras, cotizaciones, rentas y entregas; lee tickets
